@@ -1,0 +1,1539 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Organic Path – Sustainable Agriculture</title>
+  <meta name="description" content="Advantages, government schemes, certification, and challenges of organic farming in India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #3e2f20;
+      --green-light: #5a4632;
+      --brown: #2b1d15;
+      --orange: #d4a55d;
+      --blue: #3b82f6;
+      --pink: #ff59aa;
+      --yellow: #ffe578;
+      --bg: #121212;
+      --accent: #9e7b52;
+      --text: #f5f5f5;
+      --muted: #b6b6b6;
+      --card: #1e1e1e;
+      --ring: rgba(212, 165, 93, 0.15);
+      --shadow: rgba(0, 0, 0, 0.6);
+      --transition: 0.35s ease;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      position: relative;
+    }
+    .animated-bg {
+      position: fixed;
+      width: 100vw;
+      height: 100vh;
+      left: 0; top: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(32px);
+      opacity: 0.3;
+      will-change: transform;
+    }
+    .blob1 {
+      background: var(--blue);
+      width: 340px; height: 340px;
+      left: -110px; top: 60px;
+      animation: blob1-move 18s ease-in-out alternate infinite;
+    }
+    .blob2 {
+      background: var(--pink);
+      width: 220px; height: 220px;
+      right: -80px; top: 200px;
+      animation: blob2-move 16s ease-in-out alternate infinite;
+    }
+    .blob3 {
+      background: var(--yellow);
+      width: 180px; height: 180px;
+      left: 50vw; top: 82vh;
+      animation: blob3-move 22s ease-in-out alternate infinite;
+    }
+    .blob4 {
+      background: var(--orange);
+      width: 220px; height: 220px;
+      left: 70vw; top: 14vh;
+      animation: blob4-move 24s ease-in-out alternate infinite;
+    }
+    .blob5 {
+      background: var(--accent);
+      width: 160px; height: 160px;
+      left: 20vw; top: 67vh;
+      animation: blob5-move 28s ease-in-out alternate infinite;
+    }
+    @keyframes blob1-move {
+      0%,100% { transform: translate(0,0) scale(1);}
+      50% {transform: translate(190px,90px) scale(1.15);}
+    }
+    @keyframes blob2-move {
+      0%,100% {transform: translate(0,0) scale(1);}
+      50% {transform: translate(-100px,-120px) scale(0.94);}
+    }
+    @keyframes blob3-move {
+      0%,100% {transform:translate(0,0);}
+      50% {transform:translate(100px,-60px);}
+    }
+    @keyframes blob4-move {
+      0%,100% {transform:translate(0,0);}
+      50% {transform:translate(-120px,70px);}
+    }
+    @keyframes blob5-move {
+      0%,100% {transform:translate(0,0);}
+      50% {transform:translate(90px,-80px);}
+    }
+    @media(max-width:650px){
+      .animated-bg{display: none;}
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(18,18,18,0.95);
+      backdrop-filter: saturate(150%) blur(8px);
+      border-bottom: 1px solid #222;
+      z-index: 100;
+      box-shadow: 0 2px 6px var(--shadow);
+    }
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .nav {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      min-height: 80px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: "Poppins", "Inter", sans-serif;
+      font-weight: 700;
+      color: var(--orange);
+      font-size: 1.25rem;
+      cursor: default;
+      user-select: none;
+    }
+    .logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: conic-gradient(from 180deg, var(--green), var(--green-light));
+      box-shadow: 0 0 0 6px var(--ring);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .logo::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      width: 15px;
+      height: 20px;
+      background: var(--green-light);
+      clip-path: polygon(50% 0%, 100% 60%, 50% 100%, 0% 60%);
+      border-radius: 50% 50% 50% 50% / 100% 100% 0% 0%;
+      filter: drop-shadow(0 1px 0 var(--green));
+    }
+    nav.menu {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-weight: 600;
+      font-size: 0.95rem;
+      row-gap: 12px;
+      align-items:center;
+    }
+    nav.menu a {
+      color: var(--orange);
+      text-decoration: underline;
+      padding: 6px 0;
+      transition: color var(--transition);
+    }
+    .lang-wrap {
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .lang-select {
+      background: transparent;
+      color: var(--orange);
+      border: 1px solid rgba(255,255,255,0.06);
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-weight:700;
+      cursor:pointer;
+      font-size:0.95rem;
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+    }
+    .lang-select:focus {
+      outline: 2px solid var(--ring);
+    }
+    a {
+      color: var(--orange);
+      text-decoration: underline;
+      font-weight: 600;
+      transition: color 0.25s;
+    }
+    a:hover,
+    a:focus {
+      color: var(--accent);
+    }
+    .helpline {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+    }
+    .helpline .tag {
+      background: var(--accent);
+      color: #fff;
+      padding: 3px 8px;
+      border-radius: 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      user-select: none;
+      letter-spacing: 0.7px;
+    }
+    .helplines-list {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .helplines-list .btn {
+      background: var(--green);
+      color: white;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-weight: 600;
+      box-shadow: 0 2px 6px var(--ring);
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+    .helplines-list .btn:hover,
+    .helplines-list .btn:focus {
+      background-color: var(--orange);
+      box-shadow: 0 2px 8px rgba(212, 165, 93, 0.6);
+      outline: none;
+    }
+    .hero {
+      padding: 80px 0 60px;
+      background:
+        linear-gradient(135deg, rgba(46,30,15,0.65), rgba(29,12,2,0.77)),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1470&q=80') no-repeat center center / cover;
+      position: relative;
+      overflow: hidden;
+      color: var(--text);
+      text-align: left;
+      font-family: 'Poppins', sans-serif;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: 900;
+      line-height: 1.1;
+      max-width: 600px;
+      margin: 0 0 15px;
+      text-shadow: 1px 1px 16px rgba(0, 0, 0, 0.7);
+    }
+    .hero p.sub {
+      font-size: 1.25rem;
+      max-width: 580px;
+      margin-bottom: 30px;
+      text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.45);
+    }
+    .hero .cta {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 14px 24px;
+      border-radius: 12px;
+      border: none;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 160px;
+    }
+    .btn.primary {
+      background-color: var(--orange);
+      color: white;
+      box-shadow: 0 6px 20px rgba(212, 165, 93, 0.4);
+    }
+    .btn.primary:hover,
+    .btn.primary:focus {
+      background-color: var(--accent);
+      box-shadow: 0 8px 24px rgba(212, 165, 93, 0.7);
+      outline: none;
+    }
+    .btn.outline {
+      border: 2px solid var(--orange);
+      background: transparent;
+      color: var(--orange);
+      font-weight: 600;
+    }
+    .btn.outline:hover,
+    .btn.outline:focus {
+      background: var(--orange);
+      color: white;
+      outline: none;
+      border-color: var(--orange);
+    }
+    .hero-card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 25px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      color: var(--orange);
+      box-shadow: 0 6px 16px rgba(0,0,0, 0.3);
+      margin-top: 60px;
+    }
+    .stat {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.35s ease;
+    }
+    .stat:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 30px rgba(212, 165, 93, 0.14);
+    }
+    .stat b {
+      display: block;
+      font-size: 2.5rem;
+      color: var(--orange);
+      margin-bottom: 8px;
+      font-weight: 900;
+      font-family: "Poppins", sans-serif;
+      letter-spacing: 2px;
+    }
+    .stat small {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .split {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 48px;
+      align-items: start;
+    }
+    section {
+      padding: 72px 0;
+      max-width: 1160px;
+      margin: 0 auto;
+    }
+    h2 {
+      font-family: "Poppins", sans-serif;
+      font-size: 2.6rem;
+      margin: 0 0 24px;
+      color: var(--orange);
+      font-weight: 900;
+      letter-spacing: 1.2px;
+      text-align: center;
+    }
+    .section-sub {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 820px;
+      margin: 0 auto 40px;
+      text-align: center;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .grid-3,
+    .grid-2 {
+      display: grid;
+      gap: 24px;
+    }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .card {
+      background: var(--card);
+      border: 1px solid #222;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 10px var(--ring);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 28px rgba(46, 30, 15, 0.22);
+      z-index: 3;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--text);
+      border: 1px solid var(--green-light);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      user-select: none;
+      transition: background-color 0.3s ease;
+    }
+    h3 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      color: var(--orange);
+    }
+    ul {
+      padding-left: 20px;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 1rem;
+      line-height: 1.5;
+      margin: 0;
+    }
+    li { margin-bottom: 8px; }
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1px solid #222;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-top: 24px;
+      font-size: 0.95rem;
+      background: var(--card);
+      color: var(--text);
+    }
+    th,
+    td {
+      padding: 14px;
+      border-bottom: 1px solid #222;
+      background: var(--card);
+      text-align: left;
+    }
+    th {
+      background: #191410;
+      font-weight: 700;
+      color: var(--orange);
+    }
+    .quote {
+      background: var(--card);
+      border-left: 6px solid var(--brown);
+      padding: 26px 24px;
+      border-radius: 16px;
+      margin: 48px auto 0;
+      max-width: 700px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--accent);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.14);
+      text-align: center;
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    footer {
+      border-top: 1px solid #222;
+      padding: 36px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+      background-color: #1e1e1e;
+      font-weight: 600;
+      user-select: none;
+    }
+    footer a { color: var(--orange); text-decoration: underline; font-weight: 700; }
+    footer a:hover { color: var(--accent); }
+    @media (max-width: 980px) {
+      .split { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .hero-card { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 650px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        min-height: unset;
+        padding-bottom: 8px;
+      }
+      nav.menu {
+        flex-direction: column;
+        row-gap: 10px;
+        column-gap: 0;
+        width: 100%;
+      }
+    }
+    @media (max-width: 560px) {
+      .helpline { display: none; }
+      .animated-bg{display: none;}
+    }
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="animated-bg" aria-hidden="true">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+    <div class="blob blob4"></div>
+    <div class="blob blob5"></div>
+  </div>
+  <header>
+    <div class="container nav">
+      <div class="brand" aria-label="The Organic Path logo and brand name">
+        <div class="logo" role="img" aria-hidden="true"></div>
+        <span data-key="brand-name">The Organic Path</span>
+      </div>
+      <nav class="menu" role="navigation" aria-label="Primary site navigation">
+        <a href="#hero" data-key="nav-home">Home</a>
+        <a href="#benefits" data-key="nav-benefits">Benefits</a>
+        <a href="#schemes" data-key="nav-schemes">Schemes</a>
+        <a href="#challenges" data-key="nav-challenges">Challenges</a>
+        <a href="#certification" data-key="nav-certification">Certification</a>
+        <a href="#impact" data-key="nav-impact">Impact</a>
+        <a href="#contact" data-key="nav-contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:14px;align-items:center">
+        <div class="helpline" role="contentinfo" aria-label="Contact helplines">
+          <span class="tag" data-key="helpline-tag">Helpline</span>
+          <div class="helplines-list">
+            <a class="btn" href="tel:+919227011006" data-key="helpline-dharmik">Dharmik Lagdhar • 9227011006</a>
+            <a class="btn" href="tel:+917276620405" data-key="helpline-krushna">Krushna Dhande • 7276620405</a>
+          </div>
+        </div>
+        <div class="lang-wrap" aria-hidden="false">
+          <select id="languageSelect" class="lang-select" aria-label="Language selector">
+            <option value="hi">हिन्दी</option>
+            <option value="en">English</option>
+            <option value="mr">मराठी</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero fade-in-up" id="hero">
+      <div class="container split">
+        <div>
+          <h1 class="hero-title" data-key="hero-title">Sustainable Organic Farming for a Better Tomorrow</h1>
+          <p class="sub" data-key="hero-sub">An overview of advantages, government support, certification, and market development for organic agriculture across India.</p>
+          <div class="cta">
+            <a href="#certification" class="btn primary" role="button" data-key="hero-cta-1">Start Certification</a>
+            <a href="#schemes" class="btn outline" role="button" data-key="hero-cta-2">Explore Schemes</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stat">
+            <span class="tag" data-key="stat-clusters-tag">Clusters</span>
+            <b data-key="stat-clusters-value">38,043</b>
+            <small data-key="stat-clusters-desc">Organic farming clusters established nationwide.</small>
+          </div>
+          <div class="stat">
+            <span class="tag" data-key="stat-area-tag">Area Covered</span>
+            <b data-key="stat-area-value">8.41 Lakh ha</b>
+            <small data-key="stat-area-desc">Certified and under conversion across India.</small>
+          </div>
+          <div class="stat">
+            <span class="tag" data-key="stat-assist-tag">Assistance</span>
+            <b data-key="stat-assist-value">Rs 31,500/ha</b>
+            <small data-key="stat-assist-desc">PKVY support over 3 years (incl. Rs 15,000 DBT).</small>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="benefits" class="fade-in-up">
+      <h2 data-key="benefits-title">Advantages and Benefits</h2>
+      <p class="section-sub" data-key="benefits-sub">Organic farming boosts nutrition and taste, protects soils and biodiversity, and reduces energy and pollution footprints.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag" data-key="card1-tag">Nutrition &amp; Taste</span>
+          <h3 data-key="card1-title">Better Taste, Higher Nutrition</h3>
+          <ul>
+            <li data-key="card1-li1">Longer natural development enhances flavor complexity.</li>
+            <li data-key="card1-li2">Improved sugar structures contribute to nutritional value.</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=80" alt="Fresh organic fruits" style="width:100%; border-radius: 12px; margin-top: 16px;" loading="lazy">
+        </div>
+        <div class="card">
+          <span class="tag" data-key="card2-tag">Environment</span>
+          <h3 data-key="card2-title">Soil &amp; Water Protection</h3>
+          <ul>
+            <li data-key="card2-li1">Lower pesticide residues and reduced erosion.</li>
+            <li data-key="card2-li2">Maintains natural soil structure and fertility.</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Healthy soil and crops" style="width:100%; border-radius: 12px; margin-top: 16px;" loading="lazy">
+        </div>
+        <div class="card">
+          <span class="tag" data-key="card3-tag">Biodiversity</span>
+          <h3 data-key="card3-title">Ecosystem Health</h3>
+          <ul>
+            <li data-key="card3-li1">Crop rotation builds fertility and supports wildlife.</li>
+            <li data-key="card3-li2">Strengthens local ecosystem balance and diversity.</li>
+          </ul>
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=400&q=80" alt="Protected biodiversity on farm" style="width:100%; border-radius: 12px; margin-top: 16px;" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <section id="schemes" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="schemes-title">Government Schemes</h2>
+      <p class="section-sub" data-key="schemes-sub">Comprehensive support spans production, certification, marketing, and value chains for organic agriculture.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag" data-key="pkvy-tag">PKVY</span>
+          <h3 data-key="pkvy-title">Paramparagat Krishi Vikas Yojana</h3>
+          <ul>
+            <li data-key="pkvy-li1">Cluster-based organic farming with PGS certification.</li>
+            <li data-key="pkvy-li2">Assistance: Rs 31,500/ha over 3 years; Rs 15,000 DBT for inputs.</li>
+          </ul>
+          <a class="btn outline" href="https://www.myscheme.gov.in/schemes/pkvy" target="_blank" rel="noopener" aria-label="Open PKVY scheme page on myScheme" data-key="pkvy-cta">View PKVY Details</a>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="movcdner-tag">MOVCDNER</span>
+          <h3 data-key="movcdner-title">NE Region Value Chain</h3>
+          <ul>
+            <li data-key="movcdner-li1">Financial assistance: Rs 46,500/ha.</li>
+            <li data-key="movcdner-li2">FPOs/FPCs, end-to-end value chain from production to markets.</li>
+          </ul>
+          <a href="https://mygovscheme.com/mission-organic-value-chain-development-north-eastern-region/?utm_source=chatgpt.com" class="scheme-link" target="_blank" rel="noopener" data-key="movcdner-cta">Learn More About Mission Organic Value Chain Development</a>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:24px;">
+        <div class="card">
+          <span class="tag" data-key="nmoop-tag">NMOOP</span>
+          <h3 data-key="nmoop-title">Oilseeds Support</h3>
+          <ul>
+            <li data-key="nmoop-li1">50% subsidy (Rs 300/ha) for bio-fertilizers & vermicompost.</li>
+          </ul>
+          <a href="https://nmoop.gov.in/" class="scheme-link" target="_blank" rel="noopener" data-key="nmoop-cta">Learn More About NMOOP Scheme</a>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="pmpranam-tag">PM-PRANAM</span>
+          <h3 data-key="pmpranam-title">Reduce Chemical Inputs</h3>
+          <ul>
+            <li data-key="pmpranam-li1">Incentivizes states to adopt organic alternatives.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="cleanplant-tag">Clean Plant</span>
+          <h3 data-key="cleanplant-title">Virus-Free Planting</h3>
+          <ul>
+            <li data-key="cleanplant-li1">Rs 1,765 crore for clean planting material nationwide.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="margin-top:24px;">
+        <span class="tag" data-key="timeline-tag">2024 Timeline</span>
+        <div class="timeline">
+          <div class="item" data-key="timeline-q1"><b>Q1:</b> PKVY expansion across regions. <a class="timeline-link" href="https://agriwelfare.gov.in/Documents/Revised_PKVY_Guidelines_022-2023_PUB_1FEB2022.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">PKVY Guidelines</a></div>
+          <div class="item" data-key="timeline-q2"><b>Q2:</b> MOVCDNER enhancement for NE value chains. <a class="timeline-link" href="https://agriwelfare.gov.in/sites/default/files/movcdner_revised.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">MOVCDNER Document</a></div>
+          <div class="item" data-key="timeline-q3"><b>Q3:</b> Large-area certification and PGS scale-up. <a class="timeline-link" href="https://pgsindia-ncof.gov.in/PGSI/LargeArea/registration?utm_source=chatgpt.com" target="_blank" rel="noopener">PGS Large Area Registration</a></div>
+          <div class="item" data-key="timeline-q4"><b>Q4:</b> Marketing infra and Jaivik Kheti upgrades. <a class="timeline-link" href="https://www.india.gov.in/jaivik-kheti-portal?utm_source=chatgpt.com" target="_blank" rel="noopener">Jaivik Kheti Portal</a></div>
+        </div>
+      </div>
+    </section>
+    <section id="challenges" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="challenges-title">Challenges</h2>
+      <p class="section-sub" data-key="challenges-sub">Key obstacles to scale include yield gaps, higher costs, and market frictions.</p>
+      <div class="grid-3">
+        <div class="card">
+          <span class="tag" data-key="yield-tag">Yield</span>
+          <h3 data-key="yield-title">Lower Productivity</h3>
+          <ul>
+            <li data-key="yield-li1">Fewer synthetic inputs can reduce yields.</li>
+            <li data-key="yield-li2">Impacts income and food security if unmanaged.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="costs-tag">Costs</span>
+          <h3 data-key="costs-title">Higher Production Costs</h3>
+          <ul>
+            <li data-key="costs-li1">Care-intensive and labor-heavy methods.</li>
+            <li data-key="costs-li2">Raises consumer prices vs conventional.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="market-tag">Market</span>
+          <h3 data-key="market-title">Price Premium</h3>
+          <ul>
+            <li data-key="market-li1">Premiums limit accessibility and penetration.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="card">
+          <span class="tag" data-key="biomass-tag">Biomass</span>
+          <h3 data-key="biomass-title">Organic Matter Shortage</h3>
+          <ul>
+            <li data-key="biomass-li1">Insufficient biomass for large-scale nutrient supply.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="supplydemand-tag">Supply–Demand</span>
+          <h3 data-key="supplydemand-title">Perishables Gap</h3>
+          <ul>
+            <li data-key="supplydemand-li1">Mismatches for fruits and vegetables in organic markets.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="certification" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="certification-title">Certification & Documents</h2>
+      <p class="section-sub" data-key="certification-sub">Two systems: Third-party NPOP for exports and PGS for domestic markets with community verification.</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag" data-key="npop-tag">NPOP</span>
+          <h3 data-key="npop-title">Export-Focused Certification</h3>
+          <ul>
+            <li data-key="npop-li1">Covers production, processing, trading, export requirements.</li>
+            <li data-key="npop-li2">Accredited agencies ensure quality and market access.</li>
+          </ul>
+          <a class="btn outline" href="https://npop.apeda.gov.in/" target="_blank" rel="noopener" aria-label="Open NPOP portal on APEDA website" data-key="npop-cta">Visit NPOP Portal</a>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="pgs-tag">PGS</span>
+          <h3 data-key="pgs-title">Participatory Guarantee System</h3>
+          <ul>
+            <li data-key="pgs-li1">Stakeholder-driven domestic certification.</li>
+            <li data-key="pgs-li2">Community-based verification and monitoring.</li>
+          </ul>
+          <a class="btn outline" href="https://pgsindia-ncof.gov.in/PGSI/user/register" target="_blank" rel="noopener" aria-label="Register on PGS India portal" data-key="pgs-cta">Register on PGS</a>
+        </div>
+      </div>
+      <div class="card" style="margin-top:24px;overflow:auto;">
+        <span class="tag" data-key="docs-tag">Documents</span>
+        <table>
+          <thead>
+            <tr>
+              <th data-key="th-doc">Document Type</th>
+              <th data-key="th-required">Required For</th>
+              <th data-key="th-processing">Processing Time</th>
+              <th data-key="th-validity">Validity</th>
+              <th data-key="th-renewal">Renewal</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-key="td-application">Application Form</td>
+              <td data-key="td-application-for">NPOP & PGS</td>
+              <td data-key="td-application-time">~30 days</td>
+              <td data-key="td-application-valid">3 years</td>
+              <td data-key="td-application-renew">Annual review</td>
+            </tr>
+            <tr>
+              <td data-key="td-land">Land Records</td>
+              <td data-key="td-land-for">Ownership</td>
+              <td data-key="td-land-time">~15 days</td>
+              <td data-key="td-land-valid">Permanent</td>
+              <td data-key="td-land-renew">—</td>
+            </tr>
+            <tr>
+              <td data-key="td-soil">Soil Test Report</td>
+              <td data-key="td-soil-for">Fertility</td>
+              <td data-key="td-soil-time">~7 days</td>
+              <td data-key="td-soil-valid">2 years</td>
+              <td data-key="td-soil-renew">Biennial test</td>
+            </tr>
+            <tr>
+              <td data-key="td-training">Training Certificate</td>
+              <td data-key="td-training-for">Competency</td>
+              <td data-key="td-training-time">Immediate</td>
+              <td data-key="td-training-valid">5 years</td>
+              <td data-key="td-training-renew">Refresher needed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid-2" style="margin-top:24px;">
+        <div class="card">
+          <span class="tag" data-key="checklist-tag">Checklist</span>
+          <h3 data-key="checklist-title">Required Papers</h3>
+          <ul>
+            <li data-key="checklist-li1">Aadhaar, land ownership, farm history, soil reports.</li>
+            <li data-key="checklist-li2">Bank details, farm photos, input receipts, training.</li>
+          </ul>
+          <a href="https://pgsindia-ncof.gov.in/uploads/docs/16545100704317202138713Indivisual%20Farmers%20Registration%20format%20-PGS-INDIA.pdf" class="scheme-link" target="_blank" rel="noopener" data-key="checklist-cta">Individual Farmer Registration Format (PGS-INDIA PDF)</a>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="process-tag">Process</span>
+          <h3 data-key="process-title">Key Steps</h3>
+          <ul>
+            <li data-key="process-li1">Submit application with documents.</li>
+            <li data-key="process-li2">Field inspection, verification, approval, periodic monitoring.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="impact" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="impact-title">Impact & Scale</h2>
+      <p class="section-sub" data-key="impact-sub">Progress on clusters, area coverage, producer organizations, and infrastructure for organic markets.</p>
+      <div class="grid-3">
+        <div class="card"><span class="tag" data-key="impact1-tag">Scale</span><h3 data-key="impact1-title">Nationwide Rollout</h3><ul>
+          <li data-key="impact1-li1">38,043 clusters established.</li>
+          <li data-key="impact1-li2">8.41 lakh ha under organic coverage.</li>
+        </ul></div>
+        <div class="card"><span class="tag" data-key="impact2-tag">Organizations</span><h3 data-key="impact2-title">Producer Ecosystem</h3><ul>
+          <li data-key="impact2-li1">379 FPOs created; 394 collection & grading units.</li>
+          <li data-key="impact2-li2">123 processing facilities; 145 transport vehicles.</li>
+        </ul></div>
+        <div class="card"><span class="tag" data-key="impact3-tag">Certification</span><h3 data-key="impact3-title">Large Area Certification</h3><ul>
+          <li data-key="impact3-li1">Traditionally organic areas fast-tracked since 2020–21.</li>
+          <li data-key="impact3-li2">Examples include Lakshadweep and Sikkim coverage figures.</li>
+        </ul></div>
+      </div>
+    </section>
+    <section id="about" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="about-title">Our Ethos</h2>
+      <p class="section-sub" data-key="about-sub">We are stewards of the land, advancing soil health, biodiversity, and farmer livelihoods through organic practices.</p>
+      <div class="quote" data-key="quote-text">&#8220;The earth does not belong to us, we belong to the earth.&#8221; &mdash; Chief Seattle</div>
+    </section>
+    <section id="contact" class="fade-in-up" style="margin-top: 86px;">
+      <h2 data-key="getsupport-title">Get Support</h2>
+      <p class="section-sub" data-key="getsupport-sub">Access training, certification guidance, and marketing assistance. Register producers and explore direct sales on national portals.</p>
+      <div class="card" style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;flex-wrap:wrap;">
+        <div>
+          <span class="tag" data-key="contact-helpline-tag">Helpline</span>
+          <h3 style="margin:8px 0 4px" data-key="contact-name1">Dharmik Lagdhar</h3>
+          <p style="margin:0;color:#b6b6b6" data-key="contact-desc1">For certification and scheme assistance</p>
+          <h3 style="margin:8px 0 4px" data-key="contact-name2">Krushna Dhande</h3>
+          <p style="margin:0;color:#b6b6b6" data-key="contact-desc2">For general queries &amp; guidance</p>
+        </div>
+        <div class="helplines-list" style="min-width:225px;gap:8px;">
+          <a class="btn primary" href="tel:+919227011006" aria-label="Call Dharmik Lagdhar at 9227011006" data-key="contact-call1">Call 9227011006</a>
+          <a class="btn primary" href="tel:+917276620405" aria-label="Call Krushna Dhande at 7276620405" data-key="contact-call2">Call 7276620405</a>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="tag" data-key="training-tag">Training</span>
+          <h3 data-key="training-title">Capacity Building</h3>
+          <ul>
+            <li data-key="training-li1">Workshops for sustainable practices and compliance.</li>
+            <li data-key="training-li2">Certification onboarding and documentation support.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag" data-key="marketing-tag">Marketing</span>
+          <h3 data-key="marketing-title">Market Access</h3>
+          <ul>
+            <li data-key="marketing-li1">Portal registrations and infrastructure linkage.</li>
+            <li data-key="marketing-li2">Value addition, branding, and publicity assistance.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta" style="margin-top:16px">
+        <a class="btn primary" href="#" data-key="register-producer">Register Producer</a>
+        <a class="btn" href="#" data-key="download-handbook">Download Handbook (PDF)</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container" style="user-select:none;">
+      <span data-key="footer-helpline">Helpline:</span>
+      <a href="tel:+919227011006" data-key="footer-dharmik">Dharmik Lagdhar – 9227011006</a> |
+      <a href="tel:+917276620405" data-key="footer-krushna">Krushna Dhande – 7276620405</a>
+      <br />
+      <span data-key="footer-copy">&copy; 2025 The Organic Path • Sustainable Agriculture Initiative</span>
+    </div>
+  </footer>
+
+  <script>
+    // TRANSLATIONS: English (en), Hindi (hi), Marathi (mr)
+    const translations = {
+      en: {
+        // header & nav
+        "brand-name":"The Organic Path",
+        "nav-home":"Home",
+        "nav-benefits":"Benefits",
+        "nav-schemes":"Schemes",
+        "nav-challenges":"Challenges",
+        "nav-certification":"Certification",
+        "nav-impact":"Impact",
+        "nav-contact":"Contact",
+        "helpline-tag":"Helpline",
+        "helpline-dharmik":"Dharmik Lagdhar • 9227011006",
+        "helpline-krushna":"Krushna Dhande • 7276620405",
+        // hero
+        "hero-title":"Sustainable Organic Farming for a Better Tomorrow",
+        "hero-sub":"An overview of advantages, government support, certification, and market development for organic agriculture across India.",
+        "hero-cta-1":"Start Certification",
+        "hero-cta-2":"Explore Schemes",
+        // stats
+        "stat-clusters-tag":"Clusters",
+        "stat-clusters-value":"38,043",
+        "stat-clusters-desc":"Organic farming clusters established nationwide.",
+        "stat-area-tag":"Area Covered",
+        "stat-area-value":"8.41 Lakh ha",
+        "stat-area-desc":"Certified and under conversion across India.",
+        "stat-assist-tag":"Assistance",
+        "stat-assist-value":"Rs 31,500/ha",
+        "stat-assist-desc":"PKVY support over 3 years (incl. Rs 15,000 DBT).",
+        // benefits
+        "benefits-title":"Advantages and Benefits",
+        "benefits-sub":"Organic farming boosts nutrition and taste, protects soils and biodiversity, and reduces energy and pollution footprints.",
+        "card1-tag":"Nutrition & Taste",
+        "card1-title":"Better Taste, Higher Nutrition",
+        "card1-li1":"Longer natural development enhances flavor complexity.",
+        "card1-li2":"Improved sugar structures contribute to nutritional value.",
+        "card2-tag":"Environment",
+        "card2-title":"Soil & Water Protection",
+        "card2-li1":"Lower pesticide residues and reduced erosion.",
+        "card2-li2":"Maintains natural soil structure and fertility.",
+        "card3-tag":"Biodiversity",
+        "card3-title":"Ecosystem Health",
+        "card3-li1":"Crop rotation builds fertility and supports wildlife.",
+        "card3-li2":"Strengthens local ecosystem balance and diversity.",
+        // schemes
+        "schemes-title":"Government Schemes",
+        "schemes-sub":"Comprehensive support spans production, certification, marketing, and value chains for organic agriculture.",
+        "pkvy-tag":"PKVY",
+        "pkvy-title":"Paramparagat Krishi Vikas Yojana",
+        "pkvy-li1":"Cluster-based organic farming with PGS certification.",
+        "pkvy-li2":"Assistance: Rs 31,500/ha over 3 years; Rs 15,000 DBT for inputs.",
+        "pkvy-cta":"View PKVY Details",
+        "movcdner-tag":"MOVCDNER",
+        "movcdner-title":"NE Region Value Chain",
+        "movcdner-li1":"Financial assistance: Rs 46,500/ha.",
+        "movcdner-li2":"FPOs/FPCs, end-to-end value chain from production to markets.",
+        "movcdner-cta":"Learn More About Mission Organic Value Chain Development",
+        "nmoop-tag":"NMOOP",
+        "nmoop-title":"Oilseeds Support",
+        "nmoop-li1":"50% subsidy (Rs 300/ha) for bio-fertilizers & vermicompost.",
+        "nmoop-cta":"Learn More About NMOOP Scheme",
+        "pmpranam-tag":"PM-PRANAM",
+        "pmpranam-title":"Reduce Chemical Inputs",
+        "pmpranam-li1":"Incentivizes states to adopt organic alternatives.",
+        "cleanplant-tag":"Clean Plant",
+        "cleanplant-title":"Virus-Free Planting",
+        "cleanplant-li1":"Rs 1,765 crore for clean planting material nationwide.",
+        "timeline-tag":"2024 Timeline",
+        "timeline-q1":"Q1: PKVY expansion across regions. PKVY Guidelines",
+        "timeline-q2":"Q2: MOVCDNER enhancement for NE value chains. MOVCDNER Document",
+        "timeline-q3":"Q3: Large-area certification and PGS scale-up. PGS Large Area Registration",
+        "timeline-q4":"Q4: Marketing infra and Jaivik Kheti upgrades. Jaivik Kheti Portal",
+        // challenges
+        "challenges-title":"Challenges",
+        "challenges-sub":"Key obstacles to scale include yield gaps, higher costs, and market frictions.",
+        "yield-tag":"Yield",
+        "yield-title":"Lower Productivity",
+        "yield-li1":"Fewer synthetic inputs can reduce yields.",
+        "yield-li2":"Impacts income and food security if unmanaged.",
+        "costs-tag":"Costs",
+        "costs-title":"Higher Production Costs",
+        "costs-li1":"Care-intensive and labor-heavy methods.",
+        "costs-li2":"Raises consumer prices vs conventional.",
+        "market-tag":"Market",
+        "market-title":"Price Premium",
+        "market-li1":"Premiums limit accessibility and penetration.",
+        "biomass-tag":"Biomass",
+        "biomass-title":"Organic Matter Shortage",
+        "biomass-li1":"Insufficient biomass for large-scale nutrient supply.",
+        "supplydemand-tag":"Supply–Demand",
+        "supplydemand-title":"Perishables Gap",
+        "supplydemand-li1":"Mismatches for fruits and vegetables in organic markets.",
+        // certification
+        "certification-title":"Certification & Documents",
+        "certification-sub":"Two systems: Third-party NPOP for exports and PGS for domestic markets with community verification.",
+        "npop-tag":"NPOP",
+        "npop-title":"Export-Focused Certification",
+        "npop-li1":"Covers production, processing, trading, export requirements.",
+        "npop-li2":"Accredited agencies ensure quality and market access.",
+        "npop-cta":"Visit NPOP Portal",
+        "pgs-tag":"PGS",
+        "pgs-title":"Participatory Guarantee System",
+        "pgs-li1":"Stakeholder-driven domestic certification.",
+        "pgs-li2":"Community-based verification and monitoring.",
+        "pgs-cta":"Register on PGS",
+        "docs-tag":"Documents",
+        "th-doc":"Document Type",
+        "th-required":"Required For",
+        "th-processing":"Processing Time",
+        "th-validity":"Validity",
+        "th-renewal":"Renewal",
+        "td-application":"Application Form",
+        "td-application-for":"NPOP & PGS",
+        "td-application-time":"~30 days",
+        "td-application-valid":"3 years",
+        "td-application-renew":"Annual review",
+        "td-land":"Land Records",
+        "td-land-for":"Ownership",
+        "td-land-time":"~15 days",
+        "td-land-valid":"Permanent",
+        "td-land-renew":"—",
+        "td-soil":"Soil Test Report",
+        "td-soil-for":"Fertility",
+        "td-soil-time":"~7 days",
+        "td-soil-valid":"2 years",
+        "td-soil-renew":"Biennial test",
+        "td-training":"Training Certificate",
+        "td-training-for":"Competency",
+        "td-training-time":"Immediate",
+        "td-training-valid":"5 years",
+        "td-training-renew":"Refresher needed",
+        "checklist-tag":"Checklist",
+        "checklist-title":"Required Papers",
+        "checklist-li1":"Aadhaar, land ownership, farm history, soil reports.",
+        "checklist-li2":"Bank details, farm photos, input receipts, training.",
+        "checklist-cta":"Individual Farmer Registration Format (PGS-INDIA PDF)",
+        "process-tag":"Process",
+        "process-title":"Key Steps",
+        "process-li1":"Submit application with documents.",
+        "process-li2":"Field inspection, verification, approval, periodic monitoring.",
+        // impact & about
+        "impact-title":"Impact & Scale",
+        "impact-sub":"Progress on clusters, area coverage, producer organizations, and infrastructure for organic markets.",
+        "impact1-tag":"Scale",
+        "impact1-title":"Nationwide Rollout",
+        "impact1-li1":"38,043 clusters established.",
+        "impact1-li2":"8.41 lakh ha under organic coverage.",
+        "impact2-tag":"Organizations",
+        "impact2-title":"Producer Ecosystem",
+        "impact2-li1":"379 FPOs created; 394 collection & grading units.",
+        "impact2-li2":"123 processing facilities; 145 transport vehicles.",
+        "impact3-tag":"Certification",
+        "impact3-title":"Large Area Certification",
+        "impact3-li1":"Traditionally organic areas fast-tracked since 2020–21.",
+        "impact3-li2":"Examples include Lakshadweep and Sikkim coverage figures.",
+        "about-title":"Our Ethos",
+        "about-sub":"We are stewards of the land, advancing soil health, biodiversity, and farmer livelihoods through organic practices.",
+        "quote-text":"“The earth does not belong to us, we belong to the earth.” — Chief Seattle",
+        // contact
+        "getsupport-title":"Get Support",
+        "getsupport-sub":"Access training, certification guidance, and marketing assistance. Register producers and explore direct sales on national portals.",
+        "contact-helpline-tag":"Helpline",
+        "contact-name1":"Dharmik Lagdhar",
+        "contact-desc1":"For certification and scheme assistance",
+        "contact-name2":"Krushna Dhande",
+        "contact-desc2":"For general queries & guidance",
+        "contact-call1":"Call 9227011006",
+        "contact-call2":"Call 7276620405",
+        "training-tag":"Training",
+        "training-title":"Capacity Building",
+        "training-li1":"Workshops for sustainable practices and compliance.",
+        "training-li2":"Certification onboarding and documentation support.",
+        "marketing-tag":"Marketing",
+        "marketing-title":"Market Access",
+        "marketing-li1":"Portal registrations and infrastructure linkage.",
+        "marketing-li2":"Value addition, branding, and publicity assistance.",
+        "register-producer":"Register Producer",
+        "download-handbook":"Download Handbook (PDF)",
+        // footer
+        "footer-helpline":"Helpline:",
+        "footer-dharmik":"Dharmik Lagdhar – 9227011006",
+        "footer-krushna":"Krushna Dhande – 7276620405",
+        "footer-copy":"© 2025 The Organic Path • Sustainable Agriculture Initiative"
+      },
+      hi: {
+        // header & nav
+        "brand-name":"द ऑर्गेनिक पाथ",
+        "nav-home":"होम",
+        "nav-benefits":"लाभ",
+        "nav-schemes":"योजनाएँ",
+        "nav-challenges":"चुनौतियाँ",
+        "nav-certification":"प्रमाणीकरण",
+        "nav-impact":"प्रभाव",
+        "nav-contact":"संपर्क",
+        "helpline-tag":"हेल्पलाइन",
+        "helpline-dharmik":"धर्मिक लगधार • 9227011006",
+        "helpline-krushna":"कृष्णा धांडे • 7276620405",
+        // hero
+        "hero-title":"बेहतर कल के लिए सतत ऑर्गेनिक खेती",
+        "hero-sub":"भारत भर में जैविक कृषि के लाभ, सरकारी समर्थन, प्रमाणन और बाज़ार विकास का अवलोकन।",
+        "hero-cta-1":"प्रमाणीकरण शुरू करें",
+        "hero-cta-2":"योजनाएँ देखें",
+        // stats
+        "stat-clusters-tag":"क्लस्टर्स",
+        "stat-clusters-value":"38,043",
+        "stat-clusters-desc":"देशव्यापी स्थापित ऑर्गेनिक खेती क्लस्टर्स।",
+        "stat-area-tag":"कवर क्षेत्र",
+        "stat-area-value":"8.41 लाख हेक्टेयर",
+        "stat-area-desc":"भारत भर में प्रमाणित और रूपांतरण के अंतर्गत क्षेत्र।",
+        "stat-assist-tag":"सहायता",
+        "stat-assist-value":"₹31,500/हे",
+        "stat-assist-desc":"PKVY समर्थन 3 वर्षों में (₹15,000 DBT सहित)।",
+        // benefits
+        "benefits-title":"लाभ और फायदे",
+        "benefits-sub":"जैविक खेती पोषण और स्वाद बढ़ाती है, मिट्टी और जैव विविधता की रक्षा करती है, और ऊर्जा व प्रदूषण के निशान कम करती है।",
+        "card1-tag":"पोषण व स्वाद",
+        "card1-title":"बेहतर स्वाद, उच्च पोषण",
+        "card1-li1":"प्राकृतिक विकास के लंबा समय स्वाद में जटिलता लाता है।",
+        "card1-li2":"बेहतर शर्करा संरचनाएँ पोषण मूल्य में योगदान देती हैं।",
+        "card2-tag":"पर्यावरण",
+        "card2-title":"मिट्टी और जल सुरक्षा",
+        "card2-li1":"कम कीटनाशक अवशेष और कटाव में कमी।",
+        "card2-li2":"प्राकृतिक मिट्टी संरचना और उर्वरता बनाए रखता है।",
+        "card3-tag":"जैव विविधता",
+        "card3-title":"एको सिस्टम स्वास्थ्य",
+        "card3-li1":"फसल चक्रीकरण उर्वरता बनाता है और वन्यजीवों का समर्थन करता है।",
+        "card3-li2":"स्थानीय पारिस्थितिकी संतुलन और विविधता को मजबूत करता है।",
+        // schemes
+        "schemes-title":"सरकारी योजनाएँ",
+        "schemes-sub":"उत्पादन, प्रमाणन, विपणन और वैल्यू चेन के लिए व्यापक समर्थन उपलब्ध है।",
+        "pkvy-tag":"PKVY",
+        "pkvy-title":"परम्परागत कृषि विकास योजना (PKVY)",
+        "pkvy-li1":"PGS प्रमाणन के साथ क्लस्टर-आधारित ऑर्गेनिक खेती।",
+        "pkvy-li2":"सहायता: ₹31,500/हे 3 वर्षों में; इनपुट्स के लिए ₹15,000 DBT।",
+        "pkvy-cta":"PKVY विवरण देखें",
+        "movcdner-tag":"MOVCDNER",
+        "movcdner-title":"उत्तर-पूर्व क्षेत्र मूल्य श्रृंखला",
+        "movcdner-li1":"वित्तीय सहायता: ₹46,500/हे।",
+        "movcdner-li2":"FPOs/FPCs, उत्पादन से बाजार तक एंड-टू-एंड वैल्यू चेन।",
+        "movcdner-cta":"मिशन ऑर्गेनिक वैल्यू चेन के बारे में जानें",
+        "nmoop-tag":"NMOOP",
+        "nmoop-title":"तेलफल सहायता",
+        "nmoop-li1":"बायो-उर्वरक और वर्मीकम्पोस्ट के लिए 50% सब्सिडी (₹300/हे)।",
+        "nmoop-cta":"NMOOP योजना के बारे में जानें",
+        "pmpranam-tag":"PM-PRANAM",
+        "pmpranam-title":"रासायनिक इनपुट घटाएँ",
+        "pmpranam-li1":"राज्यों को ऑर्गेनिक विकल्प अपनाने के लिए प्रोत्साहन देता है।",
+        "cleanplant-tag":"क्लीन प्लांट",
+        "cleanplant-title":"वायरस-रहित पौधरोपण",
+        "cleanplant-li1":"क्लीन प्लांटिंग मटेरियल के लिए ₹1,765 करोड़।",
+        "timeline-tag":"2024 टाइमलाइन",
+        "timeline-q1":"Q1: PKVY का विस्तार। PKVY दिशानिर्देश",
+        "timeline-q2":"Q2: MOVCDNER सुधार। MOVCDNER दस्तावेज़",
+        "timeline-q3":"Q3: बड़े क्षेत्र का प्रमाणन व PGS विस्तार। PGS बड़ी क्षेत्र पंजीकरण",
+        "timeline-q4":"Q4: विपणन अवसंरचना व जैविक खेती उन्नयन। Jaivik Kheti पोर्टल",
+        // challenges
+        "challenges-title":"चुनौतियाँ",
+        "challenges-sub":"विकास के प्रमुख अवरोधों में उपज अंतर, उच्च लागत, और बाज़ार झंझट शामिल हैं।",
+        "yield-tag":"उपज",
+        "yield-title":"कम उत्पादकता",
+        "yield-li1":"कम सिंथेटिक इनपुट्स उपज घटा सकते हैं।",
+        "yield-li2":"अनियंत्रित रहने पर आय और खाद्य सुरक्षा प्रभावित होती है।",
+        "costs-tag":"लागत",
+        "costs-title":"उत्पादन लागत अधिक",
+        "costs-li1":"देखभाल-गहन और श्रम-प्रधान विधियाँ।",
+        "costs-li2":"पारंपरिक की तुलना में उपभोक्ता कीमतें बढ़ाती हैं।",
+        "market-tag":"बाज़ार",
+        "market-title":"मूल्य प्रीमियम",
+        "market-li1":"प्रीमियम पहुंच और पैठ सीमित कर सकते हैं।",
+        "biomass-tag":"जैव द्रव्यमान",
+        "biomass-title":"ऑर्गेनिक पदार्थ की कमी",
+        "biomass-li1":"बड़े पैमाने पर पोषक आपूर्ति के लिए अपर्याप्त जैव द्रव्यमान।",
+        "supplydemand-tag":"आपूर्ति–मांग",
+        "supplydemand-title":"नाशवान अंतर",
+        "supplydemand-li1":"ऑर्गेनिक फलों व सब्ज़ियों के लिए बाजार में असंतुलन।",
+        // certification
+        "certification-title":"प्रमाणीकरण एवं दस्तावेज़",
+        "certification-sub":"दो प्रणालियाँ: निर्यात के लिए तृतीय-पक्ष NPOP और घरेलू बाज़ार के लिए PGS (सामुदायिक सत्यापन)।",
+        "npop-tag":"NPOP",
+        "npop-title":"निर्यात-केंद्रित प्रमाणन",
+        "npop-li1":"उत्पादन, प्रसंस्करण, व्यापार व निर्यात आवश्यकताओं को कवर करता है।",
+        "npop-li2":"अधिकारप्राप्त एजेंसियाँ गुणवत्ता और बाजार पहुंच सुनिश्चित करती हैं।",
+        "npop-cta":"NPOP पोर्टल पर जाएँ",
+        "pgs-tag":"PGS",
+        "pgs-title":"पार्टिसिपेटरी गारंटी सिस्टम",
+        "pgs-li1":"घरेलू प्रमाणन जिसे हितधारक संचालित करते हैं।",
+        "pgs-li2":"सामुदायिक सत्यापन और निगरानी।",
+        "pgs-cta":"PGS पर पंजीकरण करें",
+        "docs-tag":"दस्तावेज़",
+        "th-doc":"दस्तावेज़ प्रकार",
+        "th-required":"किसके लिए आवश्यक",
+        "th-processing":"प्रक्रिया समय",
+        "th-validity":"वैधता",
+        "th-renewal":"नवीनीकरण",
+        "td-application":"आवेदन प्रपत्र",
+        "td-application-for":"NPOP & PGS",
+        "td-application-time":"~30 दिन",
+        "td-application-valid":"3 वर्ष",
+        "td-application-renew":"वार्षिक समीक्षा",
+        "td-land":"भूमि रिकॉर्ड",
+        "td-land-for":"स्वामित्व",
+        "td-land-time":"~15 दिन",
+        "td-land-valid":"स्थायी",
+        "td-land-renew":"—",
+        "td-soil":"मिट्टी परीक्षण रिपोर्ट",
+        "td-soil-for":"उर्वरता",
+        "td-soil-time":"~7 दिन",
+        "td-soil-valid":"2 वर्ष",
+        "td-soil-renew":"दो-वर्षीय परीक्षण",
+        "td-training":"प्रशिक्षण प्रमाणपत्र",
+        "td-training-for":"क्षमता",
+        "td-training-time":"तत्काल",
+        "td-training-valid":"5 वर्ष",
+        "td-training-renew":"रिफ्रेशर आवश्यक",
+        "checklist-tag":"चेकलिस्ट",
+        "checklist-title":"आवश्यक कागजात",
+        "checklist-li1":"आधार, भूमि स्वामित्व, खेत इतिहास, मिट्टी रिपोर्ट।",
+        "checklist-li2":"बैंक विवरण, खेत की फोटो, इनपुट रसीदें, प्रशिक्षण।",
+        "checklist-cta":"इंडिविजुअल फार्मर रजिस्ट्रेशन फॉर्मेट (PGS-INDIA PDF)",
+        "process-tag":"प्रक्रिया",
+        "process-title":"प्रमुख चरण",
+        "process-li1":"दस्तावेज़ों के साथ आवेदन जमा करें।",
+        "process-li2":"फील्ड निरीक्षण, सत्यापन, अनुमोदन, आवधिक निगरानी।",
+        // impact & about
+        "impact-title":"प्रभाव और पैमाना",
+        "impact-sub":"क्लस्टर्स, क्षेत्र कवरेज, उत्पादक संगठनों और ऑर्गेनिक बाजारों के अवसंरचना में प्रगति।",
+        "impact1-tag":"पैमाना",
+        "impact1-title":"राष्ट्रव्यापी रोलआउट",
+        "impact1-li1":"38,043 क्लस्टर्स स्थापित।",
+        "impact1-li2":"8.41 लाख हेक्टेयर ऑर्गेनिक कवरेज।",
+        "impact2-tag":"संगठन",
+        "impact2-title":"उत्पादक पारिस्थितिकी",
+        "impact2-li1":"379 FPOs बनाए गए; 394 संग्रह एवं ग्रेडिंग यूनिट।",
+        "impact2-li2":"123 प्रसंस्करण सुविधाएँ; 145 परिवहन वाहन।",
+        "impact3-tag":"प्रमाणीकरण",
+        "impact3-title":"बड़े क्षेत्र प्रमाणन",
+        "impact3-li1":"परंपरागत रूप से ऑर्गेनिक क्षेत्रों को 2020–21 से तेज किया गया।",
+        "impact3-li2":"उदाहरण के लिए लक्षद्वीप और सिक्किम कवरेज आँकड़े।",
+        "about-title":"हमारा दृष्टिकोण",
+        "about-sub":"हम भूमि के संरक्षक हैं, मिट्टी स्वास्थ्य, जैवविविधता और किसान आजीविका को बढ़ावा देते हैं।",
+        "quote-text":"“पृथ्वी हमारी नहीं है — हम पृथ्वी के हैं।” — चीफ सिएटल",
+        // contact
+        "getsupport-title":"सहायता प्राप्त करें",
+        "getsupport-sub":"प्रशिक्षण, प्रमाणन मार्गदर्शन और विपणन सहायता तक पहुँचें। उत्पादकों को पंजीकृत करें और राष्ट्रीय पोर्टलों पर प्रत्यक्ष बिक्री का अन्वेषण करें।",
+        "contact-helpline-tag":"हेल्पलाइन",
+        "contact-name1":"धर्मिक लगधार",
+        "contact-desc1":"प्रमाणीकरण और योजना सहायता के लिए",
+        "contact-name2":"कृष्णा धांडे",
+        "contact-desc2":"सामान्य प्रश्नों और मार्गदर्शन के लिए",
+        "contact-call1":"कॉल करें 9227011006",
+        "contact-call2":"कॉल करें 7276620405",
+        "training-tag":"प्रशिक्षण",
+        "training-title":"क्षमता निर्माण",
+        "training-li1":"सतत प्रथाओं और अनुपालन के लिए कार्यशालाएँ।",
+        "training-li2":"प्रमाणीकरण ऑनबोर्डिंग और दस्तावेज़ सहायता।",
+        "marketing-tag":"विपणन",
+        "marketing-title":"बाज़ार पहुँच",
+        "marketing-li1":"पोर्टल पंजीकरण और अवसंरचना लिंक।",
+        "marketing-li2":"मूल्य संवर्धन, ब्रांडिंग और प्रचार सहायता।",
+        "register-producer":"उत्पादक पंजीकृत करें",
+        "download-handbook":"हैंडबुक डाउनलोड करें (PDF)",
+        // footer
+        "footer-helpline":"हेल्पलाइन:",
+        "footer-dharmik":"धर्मिक लगधार – 9227011006",
+        "footer-krushna":"कृष्णा धांडे – 7276620405",
+        "footer-copy":"© 2025 द ऑर्गेनिक पाथ • सतत कृषि पहल"
+      },
+      mr: {
+        // header & nav
+        "brand-name":"द ऑर्गेनिक पाथ",
+        "nav-home":"होम",
+        "nav-benefits":"फायदे",
+        "nav-schemes":"योजना",
+        "nav-challenges":"आव्हाने",
+        "nav-certification":"प्रमाणपत्र",
+        "nav-impact":"परिणाम",
+        "nav-contact":"संपर्क",
+        "helpline-tag":"हेल्पलाइन",
+        "helpline-dharmik":"धर्मिक लगधार • 9227011006",
+        "helpline-krushna":"कृष्णा धांडे • 7276620405",
+        // hero
+        "hero-title":"चांगल्या भविष्यासाठी शाश्वत सेंद्रिय शेती",
+        "hero-sub":"भारतभरात सेंद्रिय शेतीचे फायदे, सरकारी समर्थन, प्रमाणपत्र आणि बाजार विकास यांचा आढावा.",
+        "hero-cta-1":"प्रमाणपत्र सुरू करा",
+        "hero-cta-2":"योजना पहा",
+        // stats
+        "stat-clusters-tag":"क्लस्टर",
+        "stat-clusters-value":"38,043",
+        "stat-clusters-desc":"राष्ट्रव्यापी स्थापन केलेले सेंद्रिय शेती क्लस्टर.",
+        "stat-area-tag":"आवरण क्षेत्र",
+        "stat-area-value":"8.41 लाख हेक्टर",
+        "stat-area-desc":"भारतभरात प्रमाणित व रूपांतरातील क्षेत्र.",
+        "stat-assist-tag":"सहाय्य",
+        "stat-assist-value":"₹31,500/हे",
+        "stat-assist-desc":"PKVY समर्थन 3 वर्षांत (₹15,000 DBT समावेश).",
+        // benefits
+        "benefits-title":"फायदे आणि लाभ",
+        "benefits-sub":"सेंद्रिय शेती पोषण व चव वाढवते, माती व जैवविविधतेचे संरक्षण करते, आणि ऊर्जा व प्रदूषण कमी करते.",
+        "card1-tag":"पोषण व चव",
+        "card1-title":"चवदार, जास्त पोषण",
+        "card1-li1":"लांब नैसर्गिक वाढीमुळे चवीत जटिलता येते.",
+        "card1-li2":"उत्तम साखर संरचना पोषणात भर घालते.",
+        "card2-tag":"पर्यावरण",
+        "card2-title":"माती व पाण्याचे संरक्षण",
+        "card2-li1":"कमी कीटकनाशक अवशेष व कट कमी.",
+        "card2-li2":"नैसर्गिक माती रचना व सुपीकता राखते.",
+        "card3-tag":"जैवविविधता",
+        "card3-title":"परिसंस्था आरोग्य",
+        "card3-li1":"पिकांची फेरबदल सुपीकता वाढवते आणि वन्यजीवांना समर्थन देते.",
+        "card3-li2":"स्थानिक परिसंस्था संतुलन व विविधता मजबूत करते.",
+        // schemes
+        "schemes-title":"सरकारी योजना",
+        "schemes-sub":"उत्पादन, प्रमाणन, विपणन व मूल्य साखळीसाठी सर्वसमावेशक समर्थन आहे.",
+        "pkvy-tag":"PKVY",
+        "pkvy-title":"परंपरागत कृषि विकास योजना (PKVY)",
+        "pkvy-li1":"PGS प्रमाणपत्रासह क्लस्टर-आधारित सेंद्रिय शेती.",
+        "pkvy-li2":"सहाय्य: ₹31,500/हे 3 वर्षांत; इनपुटसाठी ₹15,000 DBT.",
+        "pkvy-cta":"PKVY तपशील पहा",
+        "movcdner-tag":"MOVCDNER",
+        "movcdner-title":"उत्तर पूर्व विभाग मूल्य साखळी",
+        "movcdner-li1":"आर्थिक सहाय्य: ₹46,500/हे.",
+        "movcdner-li2":"FPOs/FPCs, उत्पादनापासून बाजारापर्यंत संपूर्ण मूल्य साखळी.",
+        "movcdner-cta":"मिशन ऑर्गेनिक व्हॅल्यू चेन बद्दल जाणून घ्या",
+        "nmoop-tag":"NMOOP",
+        "nmoop-title":"तेलबिया सहाय्य",
+        "nmoop-li1":"बायो-खते व वर्मीकंपोस्टसाठी 50% सबसिडी (₹300/हे).",
+        "nmoop-cta":"NMOOP योजनेबद्दल जाणून घ्या",
+        "pmpranam-tag":"PM-PRANAM",
+        "pmpranam-title":"रासायनिक इनपुट कमी करा",
+        "pmpranam-li1":"राज्यांना सेंद्रिय पर्याय स्वीकारण्यास प्रोत्साहन देते.",
+        "cleanplant-tag":"क्लीन प्लांट",
+        "cleanplant-title":"वायरस-मुक्त लागवड",
+        "cleanplant-li1":"क्लीन लागवडी साहित्यासाठी ₹1,765 कोटी.",
+        "timeline-tag":"2024 टाइमलाइन",
+        "timeline-q1":"Q1: PKVY विस्तार. PKVY मार्गदर्शक",
+        "timeline-q2":"Q2: MOVCDNER सुधारणा. MOVCDNER दस्तऐवज",
+        "timeline-q3":"Q3: मोठ्या क्षेत्राचे प्रमाणपत्र व PGS विस्तार. PGS मोठे क्षेत्र नोंदणी",
+        "timeline-q4":"Q4: विपणन पायाभूत सुविधा व Jaivik Kheti अद्ययने. Jaivik Kheti पोर्टल",
+        // challenges
+        "challenges-title":"आव्हाने",
+        "challenges-sub":"वाढीसाठी मुख्य अडथळे म्हणजे उपजचा अंतर, जास्त खर्च आणि बाजारातील अडथळे.",
+        "yield-tag":"उत्पादन",
+        "yield-title":"कमी उत्पादकता",
+        "yield-li1":"कमी सिंथेटिक इनपुटमुळे उत्पन्न कमी होऊ शकते.",
+        "yield-li2":"नियंत्रण नसल्यास उत्पन्न व अन्न सुरक्षा प्रभावित होते.",
+        "costs-tag":"खर्च",
+        "costs-title":"उत्पादन खर्च जास्त",
+        "costs-li1":"काळजी-आधारित आणि श्रमप्रधान पद्धती.",
+        "costs-li2":"पारंपरिकापेक्षा ग्राहक किंमत वाढवते.",
+        "market-tag":"बाजार",
+        "market-title":"किंमत प्रीमियम",
+        "market-li1":"प्रीमियम प्रवेश व प्रवेश मर्यादित करू शकते.",
+        "biomass-tag":"जैव द्रव्य",
+        "biomass-title":"सेंद्रिय पदार्थाची कमतरता",
+        "biomass-li1":"मोठ्या प्रमाणात पोषक पुरवठ्यासाठी अपुरे जैव द्रव्य.",
+        "supplydemand-tag":"पुरवठा–मागणी",
+        "supplydemand-title":"नाशवंत अंतर",
+        "supplydemand-li1":"सेंद्रिय फळे व भाज्यांसाठी बाजारात विसंगती.",
+        // certification
+        "certification-title":"प्रमाणपत्र व दस्तऐवज",
+        "certification-sub":"दोन्ही प्रणाली: निर्यातासाठी तृतीय-पक्ष NPOP आणि घरेलू बाजारासाठी PGS (समुदाय आधारित सत्यापन).",
+        "npop-tag":"NPOP",
+        "npop-title":"निर्यात केंद्रित प्रमाणपत्र",
+        "npop-li1":"उत्पादन, प्रक्रिया, व्यापार व निर्यातीच्या अटी कव्हर करतो.",
+        "npop-li2":"मान्यताप्राप्त एजन्सी गुणवत्ता व बाजार प्रवेश सुनिश्चित करतात.",
+        "npop-cta":"NPOP पोर्टल पहा",
+        "pgs-tag":"PGS",
+        "pgs-title":"पार्टीसिपेटरी गॅरंटी सिस्टम",
+        "pgs-li1":"हितधारक चालवलेले घरेलू प्रमाणपत्र.",
+        "pgs-li2":"समुदाय आधारित सत्यापन व देखरेख.",
+        "pgs-cta":"PGS वर नोंदणी करा",
+        "docs-tag":"दस्तऐवज",
+        "th-doc":"दस्तऐवज प्रकार",
+        "th-required":"करेकडे आवश्यक",
+        "th-processing":"प्रक्रिया कालावधी",
+        "th-validity":"वैधता",
+        "th-renewal":"नवीन करणे",
+        "td-application":"अर्ज फॉर्म",
+        "td-application-for":"NPOP & PGS",
+        "td-application-time":"~30 दिवस",
+        "td-application-valid":"3 वर्षे",
+        "td-application-renew":"वार्षिक पुनरावलोकन",
+        "td-land":"जमिनीचे नोंदी",
+        "td-land-for":"मालकी",
+        "td-land-time":"~15 दिवस",
+        "td-land-valid":"कायमस्वरूपी",
+        "td-land-renew":"—",
+        "td-soil":"माती चाचणी अहवाल",
+        "td-soil-for":"संपोषकता",
+        "td-soil-time":"~7 दिवस",
+        "td-soil-valid":"2 वर्षे",
+        "td-soil-renew":"दोन वर्षाचा चाचणी",
+        "td-training":"प्रशिक्षण प्रमाणपत्र",
+        "td-training-for":"क्षमता",
+        "td-training-time":"तात्काळ",
+        "td-training-valid":"5 वर्षे",
+        "td-training-renew":"रिफ्रेशर आवश्यक",
+        "checklist-tag":"चेकलिस्ट",
+        "checklist-title":"आवश्यक कागदपत्रे",
+        "checklist-li1":"Aadhaar, जमीन मालकी, शेताचा इतिहास, माती अहवाल.",
+        "checklist-li2":"बँक तपशील, शेत फोटो, इनपुट पावत्या, प्रशिक्षण.",
+        "checklist-cta":"इंडिव्हिज्युअल शेतकरी नोंदणी फॉरमॅट (PGS-INDIA PDF)",
+        "process-tag":"प्रक्रिया",
+        "process-title":"मुख्य टप्पे",
+        "process-li1":"दस्तऐवजांसह अर्ज सादर करा.",
+        "process-li2":"मيدानी तपासणी, सत्यापन, मंजुरी, आवधिक देखरेख.",
+        // impact & about
+        "impact-title":"परिणाम व प्रमाण",
+        "impact-sub":"क्लस्टर, क्षेत्र कव्हरेज, उत्पादक संघटना व ऑर्गेनिक बाजारांच्या पायाभूत सुविधेत प्रगती.",
+        "impact1-tag":"पैमाना",
+        "impact1-title":"राष्ट्रव्यापी रोलआउट",
+        "impact1-li1":"38,043 क्लस्टर स्थापन.",
+        "impact1-li2":"8.41 लाख हेक्टर ऑर्गेनिक कव्हरेज.",
+        "impact2-tag":"संघटना",
+        "impact2-title":"उत्पादक परिसंस्था",
+        "impact2-li1":"379 FPOs निर्मित; 394 संग्रह & ग्रेडिंग युनिट.",
+        "impact2-li2":"123 प्रक्रिया सुविधा; 145 परिवहन वाहने.",
+        "impact3-tag":"प्रमाणपत्र",
+        "impact3-title":"मोठ्या क्षेत्राचे प्रमाणपत्र",
+        "impact3-li1":"परंपरागत ऑर्गेनिक क्षेत्र 2020–21 पासून वेगवान केले.",
+        "impact3-li2":"उदा. लक्षद्वीप व सिक्कीम कव्हरेज आकडे.",
+        "about-title":"आमचा दृष्टिकोन",
+        "about-sub":"आम्ही भूमीचे संरक्षक आहोत, मातीची आरोग्य, जैवविविधता व शेतकरी उपजीविका वाढवतो.",
+        "quote-text":"“पृथ्वी आपली नसून — आपण पृथ्वीचे आहोत.” — चीफ सिएटल",
+        // contact
+        "getsupport-title":"सहाय्य मिळवा",
+        "getsupport-sub":"प्रशिक्षण, प्रमाणन मार्गदर्शन व विपणन सहाय्य मिळवा. उत्पादकांना नोंदणी करा व राष्ट्रीय पोर्टलवर थेट विक्री तपासा.",
+        "contact-helpline-tag":"हेल्पलाइन",
+        "contact-name1":"धर्मिक लगधार",
+        "contact-desc1":"प्रमाणन व योजना सहाय्यासाठी",
+        "contact-name2":"कृष्णा धांडे",
+        "contact-desc2":"सामान्य विचारणा व मार्गदर्शनासाठी",
+        "contact-call1":"कॉल करा 9227011006",
+        "contact-call2":"कॉल करा 7276620405",
+        "training-tag":"प्रशिक्षण",
+        "training-title":"क्षमता बांधणी",
+        "training-li1":"शाश्वत पद्धती व अनुपालनासाठी कार्यशाळा.",
+        "training-li2":"प्रमाणीकरण ऑनबोर्डिंग व दस्तऐवज सहाय्य.",
+        "marketing-tag":"विपणन",
+        "marketing-title":"बाजार प्रवेश",
+        "marketing-li1":"पोर्टल नोंदणी व पायाभूत सुविधा कनेक्शन.",
+        "marketing-li2":"मूल्य संवर्धन, ब्रँडिंग व प्रचार सहाय्य.",
+        "register-producer":"उत्पादक नोंदणी",
+        "download-handbook":"हँडबुक डाउनलोड करा (PDF)",
+        // footer
+        "footer-helpline":"हेल्पलाइन:",
+        "footer-dharmik":"धर्मिक लगधार – 9227011006",
+        "footer-krushna":"कृष्णा धांडे – 7276620405",
+        "footer-copy":"© 2025 द ऑर्गेनिक पाथ • शाश्वत कृषी उपक्रम"
+      }
+    };
+
+    // Apply translation to all elements with data-key
+    const applyLanguage = (lang) => {
+      // set html lang attribute for accessibility
+      document.documentElement.lang = (lang === 'hi' || lang === 'mr' || lang === 'en') ? lang : 'en';
+      const nodes = document.querySelectorAll('[data-key]');
+      nodes.forEach(node => {
+        const key = node.getAttribute('data-key');
+        const val = translations[lang] && translations[lang][key] !== undefined ? translations[lang][key] : (translations['en'][key] || node.textContent);
+        // For elements that are links containing text + children (e.g., timeline items with anchor),
+        // we will replace only textContent if node has no child anchors interfering.
+        // Use innerHTML only for timeline items that include anchor tags (we'll handle timeline separately).
+        if (node.classList.contains('timeline-item-html')) {
+          node.innerHTML = val;
+        } else if (node.tagName.toLowerCase() === 'input' || node.tagName.toLowerCase() === 'select' || node.tagName.toLowerCase() === 'option') {
+          node.value = val;
+        } else {
+          node.textContent = val;
+        }
+      });
+
+      // Special cases: timeline anchors - keep links clickable but update surrounding text labels
+      // We'll update the .timeline .item nodes individually
+      const tQ1 = document.querySelector('[data-key="timeline-q1"]');
+      if (tQ1) {
+        // the value contains text and a label for link; we'll reconstruct preserving the link URL
+        if (lang === 'en') {
+          tQ1.innerHTML = '<b>Q1:</b> PKVY expansion across regions. <a class="timeline-link" href="https://agriwelfare.gov.in/Documents/Revised_PKVY_Guidelines_022-2023_PUB_1FEB2022.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">PKVY Guidelines</a>';
+        } else if (lang === 'hi') {
+          tQ1.innerHTML = '<b>Q1:</b> PKVY का विस्तार across regions. <a class="timeline-link" href="https://agriwelfare.gov.in/Documents/Revised_PKVY_Guidelines_022-2023_PUB_1FEB2022.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">PKVY दिशानिर्देश</a>';
+        } else if (lang === 'mr') {
+          tQ1.innerHTML = '<b>Q1:</b> PKVY विस्तार. <a class="timeline-link" href="https://agriwelfare.gov.in/Documents/Revised_PKVY_Guidelines_022-2023_PUB_1FEB2022.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">PKVY मार्गदर्शक</a>';
+        }
+      }
+      const tQ2 = document.querySelector('[data-key="timeline-q2"]');
+      if (tQ2) {
+        if (lang === 'en') {
+          tQ2.innerHTML = '<b>Q2:</b> MOVCDNER enhancement for NE value chains. <a class="timeline-link" href="https://agriwelfare.gov.in/sites/default/files/movcdner_revised.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">MOVCDNER Document</a>';
+        } else if (lang === 'hi') {
+          tQ2.innerHTML = '<b>Q2:</b> MOVCDNER enhancement for NE value chains. <a class="timeline-link" href="https://agriwelfare.gov.in/sites/default/files/movcdner_revised.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">MOVCDNER दस्तावेज़</a>';
+        } else if (lang === 'mr') {
+          tQ2.innerHTML = '<b>Q2:</b> MOVCDNER सुधारणा. <a class="timeline-link" href="https://agriwelfare.gov.in/sites/default/files/movcdner_revised.pdf?utm_source=chatgpt.com" target="_blank" rel="noopener">MOVCDNER दस्तऐवज</a>';
+        }
+      }
+      const tQ3 = document.querySelector('[data-key="timeline-q3"]');
+      if (tQ3) {
+        if (lang === 'en') {
+          tQ3.innerHTML = '<b>Q3:</b> Large-area certification and PGS scale-up. <a class="timeline-link" href="https://pgsindia-ncof.gov.in/PGSI/LargeArea/registration?utm_source=chatgpt.com" target="_blank" rel="noopener">PGS Large Area Registration</a>';
+        } else if (lang === 'hi') {
+          tQ3.innerHTML = '<b>Q3:</b> Large-area certification and PGS scale-up. <a class="timeline-link" href="https://pgsindia-ncof.gov.in/PGSI/LargeArea/registration?utm_source=chatgpt.com" target="_blank" rel="noopener">PGS बड़ी क्षेत्र पंजीकरण</a>';
+        } else if (lang === 'mr') {
+          tQ3.innerHTML = '<b>Q3:</b> मोठ्या क्षेत्राचे प्रमाणपत्र व PGS विस्तार. <a class="timeline-link" href="https://pgsindia-ncof.gov.in/PGSI/LargeArea/registration?utm_source=chatgpt.com" target="_blank" rel="noopener">PGS मोठे क्षेत्र नोंदणी</a>';
+        }
+      }
+      const tQ4 = document.querySelector('[data-key="timeline-q4"]');
+      if (tQ4) {
+        if (lang === 'en') {
+          tQ4.innerHTML = '<b>Q4:</b> Marketing infra and Jaivik Kheti upgrades. <a class="timeline-link" href="https://www.india.gov.in/jaivik-kheti-portal?utm_source=chatgpt.com" target="_blank" rel="noopener">Jaivik Kheti Portal</a>';
+        } else if (lang === 'hi') {
+          tQ4.innerHTML = '<b>Q4:</b> विपणन अवसंरचना व जैविक खेती उन्नयन। <a class="timeline-link" href="https://www.india.gov.in/jaivik-kheti-portal?utm_source=chatgpt.com" target="_blank" rel="noopener">Jaivik Kheti पोर्टल</a>';
+        } else if (lang === 'mr') {
+          tQ4.innerHTML = '<b>Q4:</b> विपणन पायाभूत सुविधा व Jaivik Kheti अद्ययने. <a class="timeline-link" href="https://www.india.gov.in/jaivik-kheti-portal?utm_source=chatgpt.com" target="_blank" rel="noopener">Jaivik Kheti पोर्टल</a>';
+        }
+      }
+    };
+
+    // Initialize default language = Hindi (hi)
+    document.addEventListener('DOMContentLoaded', () => {
+      const select = document.getElementById('languageSelect');
+      // default to Hindi
+      select.value = 'hi';
+      applyLanguage('hi');
+
+      // observe for language change
+      select.addEventListener('change', (e) => {
+        const lang = e.target.value;
+        applyLanguage(lang);
+      });
+
+      // Intersection observer for fade-in-up sections
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+      document.querySelectorAll('.fade-in-up').forEach((el) => {
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
